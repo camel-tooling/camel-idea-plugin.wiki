@@ -22,7 +22,6 @@ The first one is a common Java Breakpoint that you can use for pure Java debuggi
 ## IDE CONFIGURATION
 
 Depending on the Camel runtime used, you may have additional configuration steps to do. Indeed, for now, the plugin only supports the Standalone/Main, Spring Boot, and Quarkus runtimes and for each supported runtime, a dedicated Camel Runner is provided by the plugin. 
-The Camel Runner is meant to launch a Camel application with the Camel Debugger enabled but, according to the Camel Runtime used, it could also be used to launch a test with the Camel Debugger enabled.
 
 For the sake of clarity, one dedicated sub-section is proposed per Camel Runtime / Launch mode (test or application) to better describe the configuration steps to do in each particular use case.
 
