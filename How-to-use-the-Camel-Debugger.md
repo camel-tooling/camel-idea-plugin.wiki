@@ -33,7 +33,7 @@ In the case of the Standalone/Main Runtime, there are two ways to launch a Camel
 
 ![With the Java Launcher](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/42-camel-debugger-standalone-java-launcher.gif)
 
-* With a _Camel Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel Application_ to create a new _Camel Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
+* With a _Camel Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel Application_ to create a new _Camel Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as the selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
 
 ![With a Camel Application configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/41-camel-debugger-standalone-camel-launcher.gif)
 
@@ -53,7 +53,7 @@ In the case of the Spring Boot Runtime, there are two ways to launch a Camel app
 
 ![With the Java Launcher](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/45-camel-debugger-springboot-java-launcher.gif)
 
-* With a _Camel SpringBoot Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel SpringBoot Application_ to create a new _Camel SpringBoot Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
+* With a _Camel SpringBoot Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel SpringBoot Application_ to create a new _Camel SpringBoot Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as the selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
 
 ![With a Camel SpringBoot Application configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/44-camel-debugger-springboot-camel-launcher.gif)
 
@@ -69,7 +69,7 @@ With the _JUnit Launcher_ by clicking on the green arrow in front of the declara
 
 In the case of the Quarkus Runtime, the only way to launch a Camel application with the Camel Debugger enabled is by adding a new _Camel Quarkus Application_ configuration.
 
-With a _Camel Quarkus Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel Quarkus Application_ to create a new _Camel Quarkus Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
+With a _Camel Quarkus Application_ configuration by clicking on the menu items _Run_ / _Edit Configurations..._, then _+_ (in the top left of the popup window) to add a new configuration then finally _Camel Quarkus Application_ to create a new _Camel Quarkus Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as the selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
 
 ![With a Camel Quarkus Application configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/47-camel-debugger-quarkus-camel-launcher.gif)
 
