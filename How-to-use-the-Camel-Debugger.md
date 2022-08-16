@@ -27,11 +27,11 @@ For the sake of clarity, one dedicated sub-section is proposed per Camel Runtime
 
 ### Configuration in case of an application using the Standalone/Main Runtime
 
-In the case of the Standalone/Main Runtime, there are two ways to launch a Camel application with the Camel Debugger enabled, either seamlessly using directly the _Java Configuration_ or by adding a new _Camel Application_ configuration.
+In the case of the Standalone/Main Runtime, there are two ways to launch a Camel application with the Camel Debugger enabled, either seamlessly using directly a _Java Configuration_ or by adding a new _Camel Application_ configuration.
 
-* With the _Java Configuration_ by clicking on the green arrow in front of the main method declaration or the declaration of the class holding the main method, then by selecting **Debug** as shown below:
+* With a _Java Configuration_ by clicking on the green arrow in front of the main method declaration or the declaration of the class holding the main method, then by selecting **Debug** as shown below:
 
-![With the Java Configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/42-camel-debugger-standalone-java-launcher.gif)
+![With a Java Configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/42-camel-debugger-standalone-java-launcher.gif)
 
 * With a _Camel Application_ configuration by going in the menu to _Run_ / _Edit Configurations..._, then _+_ (in the top left) to add a new configuration then finally _Camel Application_ to create a new _Camel Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
 
@@ -47,11 +47,11 @@ With the _JUnit Configuration_ by clicking on the green arrow in front of the de
 
 ### Configuration in case of an application using the Spring Boot Runtime
 
-In the case of the Spring Boot Runtime, there are two ways to launch a Camel application with the Camel Debugger enabled, either seamlessly using directly the _Java Configuration_ or by adding a new _Camel SpringBoot Application_ configuration.
+In the case of the Spring Boot Runtime, there are two ways to launch a Camel application with the Camel Debugger enabled, either seamlessly using directly a _Java Configuration_ or by adding a new _Camel SpringBoot Application_ configuration.
 
-* With the _Java Configuration_ by clicking on the green arrow in front of the main method declaration or the declaration of the class holding the main method, then by selecting **Debug** as shown below:
+* With a _Java Configuration_ by clicking on the green arrow in front of the main method declaration or the declaration of the class holding the main method, then by selecting **Debug** as shown below:
 
-![With the Java Configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/45-camel-debugger-springboot-java-launcher.gif)
+![With a Java Configuration](https://github.com/camel-idea-plugin/camel-idea-plugin/blob/main/img/45-camel-debugger-springboot-java-launcher.gif)
 
 * With a _Camel SpringBoot Application_ configuration by going in the menu to _Run_ / _Edit Configurations..._, then _+_ (in the top left) to add a new configuration then finally _Camel SpringBoot Application_ to create a new _Camel SpringBoot Application_ configuration based on a template. Most of the time, the default parameters are good enough so you can click _OK_, the configuration then appears as selected _Run/Debug Configuration_ such that you can simply click on the **Debug** button to launch the application with the Camel Debugger enabled as shown below:
 
