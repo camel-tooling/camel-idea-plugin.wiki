@@ -13,7 +13,7 @@ This article will explain how it is possible to use it with the IntelliJ plugin 
 
 On any type of file supported by the plugin (currently Java, XML, and YAML) in which you define your routes, you can simply click on the margin in front of the line where you want to set your breakpoint in a given route. A red dot then appears in the margin indicating that the breaking point has been added with success. 
 
-In the case of a route defined in a Java class, when you click on the margin, the plugin proposes 2 types of breakpoint which are **_Java Line Breakpoint_** and **_Camel Breakpoint_** as shown in the following screenshot: 
+In the case of a route defined in a Java class, when you click on the margin, IntelliJ proposes 2 types of breakpoint which are **_Java Line Breakpoint_** and **_Camel Breakpoint_** as shown in the following screenshot: 
 
 <img width="266" alt="image" src="https://user-images.githubusercontent.com/1618116/184907832-0eeab027-039d-42ea-9aea-c36019338697.png">
 
